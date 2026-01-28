@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Sell Anything</title>
+</head>
+<body>
+
+<!-- HERO SECTION -->
+<h1>Sell More. Faster.</h1>
+<p>The simplest way to grow your business online.</p>
+<a href="#contact">Get Started</a>
+
+<hr>
+
+<!-- PROBLEM -->
+<h2>The Problem</h2>
+<p>Most businesses fail online because their website does not convert visitors into buyers.</p>
+
+<!-- SOLUTION -->
+<h2>The Solution</h2>
+<p>A simple, clear, persuasive website that guides the visitor to take action.</p>
+
+<!-- BENEFITS -->
+<h2>Why This Works</h2>
+<ul>
+    <li>Clear message</li>
+    <li>Strong call to action</li>
+    <li>Works on mobile</li>
+</ul>
+
+<!-- PRODUCT -->
+<h2>What I Offer</h2>
+<p>High-quality product or service that solves a real problem.</p>
+
+<!-- CTA -->
+<h2 id="contact">Ready to Buy?</h2>
+<a href="https://wa.me/973XXXXXXXX">Contact Me on WhatsApp</a>
+
+</body>
+</html>
